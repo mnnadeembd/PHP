@@ -1,0 +1,213 @@
+body{
+    background: linear-gradient(90deg, #42047E, #07F49E);
+    color: #ffd634;
+    min-height: 100vh;
+    margin: 0;
+    text-align: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* wrapper for better control */
+div{
+    background: rgba(0, 0, 0, 0.25);
+    padding: 30px;
+    border-radius: 12px;
+
+    width: 80%;
+    max-width: 900px;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    backdrop-filter: blur(8px);
+
+    margin-bottom: 20px;
+}
+
+/* heading */
+h1 {
+    color: #ffd634;
+    margin-bottom: 20px;
+}
+
+/* form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    width: 60%;
+    margin: auto;
+}
+
+/* labels */
+label {
+    display: block;
+    margin-top: 10px;
+    color: #fff;
+    font-weight: bold;
+    text-align: left;
+}
+
+/* inputs */
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 6px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input[type="text"]:focus {
+    transform: scale(1.02);
+    box-shadow: 0 0 10px #07F49E;
+}
+
+/* submit button */
+input[type="submit"] {
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background: linear-gradient(90deg, #42047E, #07F49E);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+    background: red;
+    transform: scale(1.05);
+}
+
+/* links */
+a {
+    display: inline-block;
+    padding: 10px 20px;
+    background: linear-gradient(90deg, #42047E, #07F49E);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+a:hover{
+    background: #42047E;
+    transform: scale(1.1);
+    color: #ff3434;
+}
+
+/* TABLE */
+.student-table {
+    width: 500px;
+    margin: 20px auto;   /* ✅ center করে দেয় */
+    border-collapse: collapse;
+    background: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(8px);
+    border-radius: 10px;
+    overflow: hidden;
+    color: #fff;
+}
+
+.student-table th {
+    background: linear-gradient(90deg, #42047E, #07F49E);
+    padding: 12px;
+}
+
+.student-table td {
+    padding: 10px;
+    text-align: center;
+}
+
+.student-table tr:hover {
+    background: rgba(255,255,255,0.1);
+}
+
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: linear-gradient(90deg, #42047E, #07F49E);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    
+    font-size: 16px;
+    width: auto;
+    max-width: 100%;
+}
+
+/* hover effect */
+.btn:hover {
+    background: #42047E;
+    transform: scale(1.05);
+}
+
+/* active click effect */
+.btn:active {
+    transform: scale(0.98);
+}
+
+/* responsive for mobile */
+@media (max-width: 600px) {
+    .btn {
+        width: 100%;
+        font-size: 14px;
+        padding: 12px;
+    }
+}
+
+.action-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 4px 8px;
+    border-radius: 8px;
+
+    background: linear-gradient(90deg, #07F49E, #42047E);
+    color: #fff;
+
+    font-size: 10px;
+    
+
+    border: none;
+    cursor: pointer;
+
+    gap: 6px;
+    transition: all 0.3s ease;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* hover effect */
+.action-btn:hover {
+    background: linear-gradient(90deg, #42047E, #07F49E);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+/* active click */
+.action-btn:active {
+    transform: scale(0.95);
+}
+
+/* responsive mobile */
+@media (max-width: 600px) {
+    .action-btn {
+        width: 100%;
+        font-size: 13px;
+        padding: 10px;
+    }
+}
